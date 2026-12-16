@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Bayan</string>
+    <string name="app_subtitle">Quran Tracker &amp; Daily Journal</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_ledger">Journal Log</string>
+    <string name="nav_stats">Stats &amp; Backup</string>
+    <string name="how_to_use_title">Using Bayan</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+</resources>

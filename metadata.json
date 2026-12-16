@@ -1,0 +1,8 @@
+{
+  "name": "Remix Bayan",
+  "description": "An elegant offline-first Daily Journal and Quran reading Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
